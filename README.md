@@ -30,6 +30,7 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 
 ## 📚 分主题详细教程
 
+- [ChatGPT 4年订阅与模型演变：Plus → Pro → Pro 100/200/500 一表看懂（2022-2026）](docs/chatgpt-plus-kaitong-moxing-yanbian-2022-2026.md)（2026-11-30）
 - [gpt 充值怎么看周额度：从 90% 用量反推 Plus / Pro 容量，再决定要不要升档（2026）](docs/chatgpt-plus-pro-token-edu.md)（2026-11-28 更新）
 - [codex 代充前先分清：套餐直充还是按量额度？登录方式选错等于白充｜Plus 168 元、30 天质保](docs/codex-daichong-denglu-fangshi-2026.md)（2026-11-12 更新）
 - [chatgpt plus 购买还是先买 Go？20 美元与 8 美元怎么选，12 月 11 日语音换代前看清（2026）](docs/chatgpt-plus-goumai-go-duibi-2026.md)（2026-11-11 更新）
