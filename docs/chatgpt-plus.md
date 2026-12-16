@@ -5,9 +5,27 @@ description: "2026 年国内用户 ChatGPT Plus 购买与充值完整教程：�
 
 # ChatGPT Plus购买教程 2026：国内用支付宝/微信充值 Plus 的完整流程
 
-> 最后更新：2026 年 8 月 · 适用于 ChatGPT Plus（20 美元/月）及 Pro 订阅
+> 最后更新：2026 年 12 月 17 日 · 适用于 ChatGPT Plus（20 美元/月）及 Pro 订阅
 
 国内用户想开通 ChatGPT Plus，第一步遇到的不是「怎么用」，而是「怎么付」。这篇把 gpt plus充值 从付款到到账的每一步讲清楚，并回答周期选择和风险问题。
+
+## 12 月新变化
+
+- **12 月 1 日起**：Plus / Pro / Business 的 ChatGPT 与 Codex 共用一份额度，按 token 计算；Instant 聊天不计入。剩余额度和重置时间在 [chatgpt.com](https://chatgpt.com) 的 Settings → Usage 查看。
+- **12 月 11 日**：GPT-6.3 Astra 上线，Plus / Pro / Business 的 Astra 用量是上一代的 3 倍。Plus 在 Work 或 Codex 里选用，不在普通聊天菜单里；分批开放，没看到就等几天，不需要另买套餐。
+- **聊天默认模型**：GPT-6.2 Sol。
+- **12 月 23 日**：GPT-5.6 Sol 从 Chat 下线，还在用旧模型的对话会切到新模型，不影响订阅。
+
+额度用完后有三条路：等额度重置、升级套餐，或购买 credits 继续用。共享额度下怎么选档：
+
+| 你的用法 | 建议档位 |
+| --- | --- |
+| 以聊天、写作、查资料为主，偶尔写点代码 | Plus |
+| 每天用 Codex 写代码，每周都在等额度重置 | Pro 100 |
+| 多个项目并行、长时间跑 Astra 复杂任务 | Pro 200 |
+| 对速度敏感、需要 Ultrafast | Pro 500 |
+
+更多说明见 [ChatGPT代充](https://www.czgptai.com/blog/guonei-chatgpt-chongzhi-guide-2026)。
 
 ## 为什么官网直接买不了
 
@@ -24,7 +42,7 @@ OpenAI 的支付由 Stripe 处理，会按银行卡 BIN 段识别发卡地区。
 | 1 | 选择 ChatGPT Plus 套餐（月/季/年），支付宝或微信付款 | 1 分钟 |
 | 2 | 系统自动发放卡密 | 1–2 分钟 |
 | 3 | 在兑换页填入卡密和 ChatGPT 账号邮箱，自助完成升级 | 2 分钟 |
-| 4 | 回到 ChatGPT 刷新，出现 Plus 标识即成功 | 即时 |
+| 4 | 回到 [chatgpt.com](https://chatgpt.com) 刷新，出现 Plus 标识即成功 | 即时 |
 
 全程不需要提供账号密码，不需要虚拟卡，不需要切换 Apple ID。
 
@@ -62,6 +80,8 @@ OpenAI 的支付由 Stripe 处理，会按银行卡 BIN 段识别发卡地区。
 
 **Q：iPhone 用户走礼品卡还是代充？**
 熟悉美区操作、已有美区 Apple ID 的用户可以走内购；否则代充的综合成本（时间 + 风险）更低。
+
+更新于 2026-12-17
 
 ---
 

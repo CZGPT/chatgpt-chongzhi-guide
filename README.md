@@ -1,6 +1,6 @@
 # ChatGPT充值指南 2026：国内用户如何用支付宝/微信开通 Plus、Pro、Codex
 
-> 最后更新：2026 年 11 月 · 适用于 ChatGPT Plus / Pro / Codex / Business 及其他主流 AI 订阅
+> 最后更新：2026 年 12 月 17 日 · 适用于 ChatGPT Plus / Pro / Codex / Business 及其他主流 AI 订阅
 >
 > 本仓库持续维护，整理国内用户 ChatGPT 充值的全部可行路径、避坑要点与常见报错解法。觉得有用请点个 Star，有新变化欢迎提 Issue。
 
@@ -10,6 +10,7 @@
 
 ## 目录
 
+- [12 月新变化（充值前先看）](#-12-月新变化充值前先看)
 - [为什么国内 ChatGPT 充值总是失败](#为什么国内-chatgpt-充值总是失败)
 - [2026 年主流充值方式对比](#2026-年主流充值方式对比)
 - [ChatGPT Plus 购买完整流程](#chatgpt-plus-购买完整流程)
@@ -18,6 +19,28 @@
 - [常见报错与真正含义](#国内用户自己充值最常撞上的报错)
 - [常见问题 FAQ](#常见问题-faq)
 - [免责声明](#免责声明)
+---
+
+## 🆕 12 月新变化（充值前先看）
+
+| 日期 | 变化 | 对充值 / 使用的影响 |
+|---|---|---|
+| 12 月 1 日起 | Plus / Pro / Business 的 ChatGPT 与 Codex 共用一份额度，按 token 计算；Instant 聊天不计入 | 写代码多的人额度消耗更快；可在 chatgpt.com 的 Settings → Usage 查看剩余额度和重置时间 |
+| 12 月 11 日 | GPT-6.3 Astra 上线，Plus / Pro / Business 的 Astra 用量是上一代的 3 倍 | Plus 在 Work 或 Codex 里选用，不在普通聊天菜单里；分批开放，没看到就等几天 |
+| 11 月 23 日起 | 聊天默认模型为 GPT-6.2 Sol | Plus 即可用 |
+| 12 月 23 日 | GPT-5.6 Sol 从 Chat 下线 | 还在用旧模型的对话会切到新模型，不影响订阅 |
+
+额度用完后有三条路：等额度重置、升级套餐，或购买 credits 继续用。如果每周都在「等重置」，说明 Plus 已经不够，可以按下表选档：
+
+| 你的用法 | 建议档位 |
+| --- | --- |
+| 以聊天、写作、查资料为主，偶尔写点代码 | Plus |
+| 每天用 Codex 写代码，每周都在等额度重置 | Pro 100 |
+| 多个项目并行、长时间跑 Astra 复杂任务 | Pro 200 |
+| 对速度敏感、需要 Ultrafast | Pro 500 |
+
+完整的 12 月变化、选档建议和充值步骤，见 [ChatGPT充值](https://www.czgptai.com/blog/guonei-chatgpt-chongzhi-guide-2026)。
+
 ---
 
 ## 🆕 最新文章
@@ -118,7 +141,7 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
    ![提交前核对充值套餐与账号邮箱](assets/duihuan-queren-tijiao.png)
 
    ![ChatGPT Plus充值成功页面：状态已完成](assets/chongzhi-chenggong.png)
-4. **确认到账**：回到 ChatGPT 刷新页面，左下角出现 Plus 标识即开通成功。全程不需要提供账号密码。
+4. **确认到账**：回到 [chatgpt.com](https://chatgpt.com) 刷新页面，左下角出现 Plus 标识即开通成功。全程不需要提供账号密码。
 
    ![ChatGPT账号显示Plus标识：充值开通成功](assets/chatgpt-plus-kaitong-chenggong.png)
 
@@ -130,7 +153,8 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 
 - **按 API 计费太贵，订阅制才是正确姿势。** 用 API key 裸跑 Codex，一次大型重构烧掉几美金是常态，重度使用月账单轻松超过订阅价数倍。订阅内含的用量额度相当于官方在大幅补贴重度用户。
 - **订阅包含什么**：额度内使用云端任务、本地 CLI、IDE 集成等完整能力，额度按周期刷新。
-- **充值流程与 Plus 完全一致**：选 Codex 套餐 → 支付宝/微信付款 → 卡密自助兑换 → 回到 Codex 刷新生效。团队批量开通逐个下单即可，每个订阅独立绑定账号。
+- **12 月起 Codex 不再有独立额度**：12 月 1 日起，Codex 与 ChatGPT 的推理、Work 任务共用一份额度；GPT-6.3 Astra 于 12 月 11 日上线，可在 Codex 中选用。
+- **充值流程与 Plus 完全一致**：选 Codex 套餐 → 支付宝/微信付款 → 卡密自助兑换 → 回到 [chatgpt.com](https://chatgpt.com)（Codex）刷新生效。团队批量开通逐个下单即可，每个订阅独立绑定账号。
 
 同时使用 Claude Code 的双持用户：Claude Pro 的充值流程完全相同，可以在同一平台解决。
 
@@ -165,7 +189,7 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 正规平台使用合规的企业级海外支付通道，单纯因充值导致封号的概率极低。真正的风险是：低价服务的问题支付渠道，以及共享账号异地登录。选对平台、独立订阅，基本不用担心。
 
 **Q：Codex 和 ChatGPT Plus 的充值有什么区别？**
-支付体系完全相同，都走 OpenAI 官方订阅。Codex 面向开发者，订阅额度比裸调 API 划算得多。
+支付体系完全相同，都走 OpenAI 的订阅。12 月 1 日起，Codex 不再有独立额度，而是与 ChatGPT 共用一份额度。Codex 面向开发者，订阅额度比裸调 API 划算得多。
 
 **Q：到期怎么续费？会自动扣款吗？**
 多数代充服务是单月买断制，到期不自动扣款。到期前 3–5 天回原平台再下一单；想省事直接选季度/年度套餐，平摊最便宜。gpt订阅的长期成本控制核心就是买断制 + 长周期。
@@ -183,3 +207,5 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 ---
 
 *如果这份指南帮到了你，点个 ⭐ Star 是最好的支持——也能让更多被支付问题卡住的人搜到它。*
+
+更新于 2026-12-17
