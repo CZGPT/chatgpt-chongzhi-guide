@@ -42,7 +42,7 @@ Claude Code 的用量走 Claude 订阅额度。对每天用它写代码的开发
 可以。主流代充平台一般同时覆盖 ChatGPT Plus / Pro、Codex、Claude Pro，以及 Gemini、Grok、Suno 等其他 AI 订阅。
 
 **Q：通过代充开通 Claude 会被封号吗？**
-逻辑与 ChatGPT 相同：正规平台的企业级支付通道 + 独立订阅 + 不共享账号，风险极低。低价问题渠道和共享账号才是封号主因。
+逻辑与 ChatGPT 相同：正规平台的企业级支付通道 + 独立订阅 + 不与他人共用账号，风险极低。低价问题渠道和多人共用账号才是封号主因。
 
 **Q：Claude Pro 充值后 Claude Code 里没生效？**
 登出 Claude Code 重新登录刷新鉴权，确认充值邮箱与登录账号一致。

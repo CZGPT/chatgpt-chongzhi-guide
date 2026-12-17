@@ -60,7 +60,7 @@ OpenAI 同时推出两款模型：旗舰版 GPT-6.2 Astra，以及主打性价�
 - 按 OpenAI 官方成绩，Astra 在专业 Agent 任务上超过 Claude Fable 5.2，成本约为后者的 5%；但在沟通、写作和自主交付上，多数评测认为 Fable 5.2 体验更好。
 - 写作类任务可以同时备一个 Claude 或 Gemini。日常使用和轻度写代码，原文建议选 ChatGPT Plus；需要长时间跑 GPT-6.2 Astra 高推理强度、大量使用 Codex 的重度用户，建议选 ChatGPT Pro。
 
-GPT-6.2 需要 ChatGPT Plus 或 Pro 会员。国内用户如需开通，原文写的是可用支付宝、微信或 USDT 购买卡密，约 2 分钟开通，享 30 天质保。开通入口见 [ChatGPT充值](https://www.czgptai.com/gptget)。
+GPT-6.2 需要 ChatGPT Plus 或 Pro 会员。国内用户如需开通，原文写的是可用支付宝或微信购买卡密，约 2 分钟开通，享 30 天质保。开通入口见 [ChatGPT充值](https://www.czgptai.com/gptget)。
 
 ## 相关链接
 

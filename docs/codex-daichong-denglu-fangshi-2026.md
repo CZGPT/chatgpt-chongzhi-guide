@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "codex 代充前先分清：套餐直充还是按量额度？登录方式选错等于白充｜Plus 168 元、30 天质保"
+title: "codex 代充前先分清：套餐直充还是按量额度？登录方式选错等于白充｜30 天质保"
 description: "codex 代充有两种：给 ChatGPT 账号升级 Plus/Pro（用 ChatGPT 登录 Codex），或购买按 API 费率扣的按量额度（用 API Key 登录）。按 OpenAI 官方文档讲清两者区别、codex login status 自查、5 小时与每周额度怎么看，以及 CLI 0.167 登录入口变化。"
 ---
 
-# codex 代充前先分清：套餐直充还是按量额度？登录方式选错等于白充｜Plus 168 元、30 天质保
+# codex 代充前先分清：套餐直充还是按量额度？登录方式选错等于白充｜30 天质保
 
 **先说结论：** codex 代充其实是两种不同的东西：一种是给你自己的 ChatGPT 账号升级 Plus / Pro，Codex 要用 **Sign in with ChatGPT** 登录才能吃到套餐额度；另一种是按量计费的额度，按 API 费率扣，要用 **API Key** 登录。官方文档写得很清楚：用 API Key 登录时，Codex 按标准 API 价格计费，**不会**用 ChatGPT 套餐里的额度（[Codex Authentication](https://developers.openai.com/codex/auth)）。所以充之前先想好自己用哪种登录方式，否则就会出现“钱付了、Codex 还是提示没额度”。
 
@@ -53,7 +53,7 @@ description: "codex 代充有两种：给 ChatGPT 账号升级 Plus/Pro（用 Ch
 
 1. **想好登录方式**，对照第二节的表，确认买的是套餐还是按量额度。
 2. **确认账号**：套餐直充是充到**你自己的 ChatGPT 账号**，先在网页 Settings → Account 看清邮箱。正规的直充不需要你交出账号密码。
-3. **核对价格和售后**：国内银行卡在官网常被拒付，可以选支付宝或微信付款的渠道。以 [czgptai.com 套餐页](https://www.czgptai.com/gpt-checkout)为例，目前公开标价 ChatGPT Plus ¥168/月，写明 2 分钟开通、30 天质保、可提供购买收据。同页的“Codex 额度充值”属于按量额度，标注 20 档 ¥168（500 积分，页面写“1 美元 = 25 额度”），按 OpenAI 标准 API 费率消耗（2026-11-12 核对）。按量额度具体怎么接入 Codex，以下单页说明为准。站点目前提示“支付宝暂时限额无法支付较大金额”，大额建议用微信。售后规则可以先看它的 [常见问题](https://www.czgptai.com/faq)。
+3. **核对价格和售后**：国内银行卡在官网常被拒付，可以选支付宝或微信付款的渠道。以 [czgptai.com 套餐页](https://www.czgptai.com/gpt-checkout)为例，目前公开展示 ChatGPT Plus 等套餐价格，写明 2 分钟开通、30 天质保、可提供购买收据。同页的“Codex 额度充值”属于按量额度，按美元档位标注（页面写“1 美元 = 25 额度”），按 OpenAI 标准 API 费率消耗（2026-11-12 核对）。按量额度具体怎么接入 Codex，以下单页说明为准。售后规则可以先看它的 [常见问题](https://www.czgptai.com/faq)。
 4. **充完马上验证**：套餐直充后 `codex logout` 再 `codex login`，用 `/status` 看额度；按量额度用 `codex login status` 确认显示的是 API Key。
 
 如果 Codex 弹出要验证手机号，官方的验证流程和不支持的号码类型可以看 [Codex 手机号验证教程 Space](https://huggingface.co/spaces/czgptai/codex-yanzheng)；套餐档位速查可以看 [Codex 充值 Space](https://huggingface.co/spaces/czgptai/codex-chongzhi)。

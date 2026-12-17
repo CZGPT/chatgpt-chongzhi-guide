@@ -76,7 +76,7 @@ Artificial Analysis 智商指数：Neon 61 分，高于 Claude Opus 5.5（59）�
 
 原文建议：大多数人开 Google AI Pro 用 Neon，性价比最高。需要 Gemini 4 Carbon 做超长程项目，或想体验 Project Genie 和 Genie 4 世界模型，再选 Ultra。
 
-Neon 需要 Google AI Pro 或 Ultra 订阅。国内用户如果没有海外信用卡，原文的开通步骤是：打开 CZGPT 充值页，选择 Pro 或 Ultra，用支付宝、微信或 USDT 付款，按页面教程激活；原文写的是约 2 分钟开通，享 30 天质保，可开购买收据。开通入口见 [Gemini充值](https://www.czgptai.com/gptget)。
+Neon 需要 Google AI Pro 或 Ultra 订阅。国内用户如果没有海外信用卡，原文的开通步骤是：打开 CZGPT 充值页，选择 Pro 或 Ultra，用支付宝或微信付款，按页面教程激活；原文写的是约 2 分钟开通，享 30 天质保，可开购买收据。开通入口见 [Gemini充值](https://www.czgptai.com/gptget)。
 
 ## 相关链接
 
