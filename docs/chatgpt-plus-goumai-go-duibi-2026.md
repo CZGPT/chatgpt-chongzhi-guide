@@ -43,7 +43,7 @@ description: "chatgpt plus 购买前要不要先试 ChatGPT Go？按 OpenAI 官�
 
 ## 四、算一笔账：一年差多少
 
-按官方月费算，Go 一年约 96 美元（8 × 12），Plus 一年 240 美元（20 × 12），差 144 美元。用国内充值渠道的话，以下文 czgptai.com 的公开标价为例，两者每月差 ¥89。
+按官方月费算，Go 一年约 96 美元（8 × 12），Plus 一年 240 美元（20 × 12），差 144 美元。用国内充值渠道的话，两者的实际差价以下单页当时展示为准。
 
 这笔差价值不值，可以按下面的思路判断：
 
@@ -58,7 +58,7 @@ description: "chatgpt plus 购买前要不要先试 ChatGPT Go？按 OpenAI 官�
 1. **确认登录的账号**：网页端 Settings → Account 查看邮箱。手机 App 现在可以同时登录 2 个账号，充之前先切到要升级的那个。
 2. **注意设备数量限制**：官方[卡和设备限制说明](https://help.openai.com/en/articles/20001559-understanding-card-and-device-limits-in-chatgpt)写明，Go、Plus、Pro 都计入“一台设备可用的付费账号数”，具体数量没有公开。一台电脑上不要轮流登录太多付费账号，否则可能提示 Device limit reached。
 3. **从 Plus 降到 Go 不退差价**：官方说明，降级会在当前计费周期结束后生效，不退还剩余费用。
-4. **核对价格和售后**：国内用户如果没有海外卡，可以选择支付宝或微信的充值方式。以 [czgptai.com 套餐页](https://www.czgptai.com/gpt-checkout)为例，目前公开标价 ChatGPT Go ¥79/月、ChatGPT Plus ¥168/月，写明 2 分钟开通、30 天质保、可提供购买收据，无需提供账号密码（2026-11-11 核对）。该站页面目前提示“支付宝暂时限额，请优先使用微信支付”，下单前留意。售后规则可以先看它的 [FAQ](https://www.czgptai.com/faq)。
+4. **核对价格和售后**：国内用户如果没有海外卡，可以选择支付宝或微信的充值方式。以 [czgptai.com 套餐页](https://www.czgptai.com/gpt-checkout)为例，目前公开展示 ChatGPT Go、ChatGPT Plus 等套餐价格，写明 2 分钟开通、30 天质保、可提供购买收据，无需提供账号密码（2026-11-11 核对）。售后规则可以先看它的 [FAQ](https://www.czgptai.com/faq)。
 
 开通后，在 Settings → Account 看到 Go 或 Plus 就是生效了；还显示 Free，先确认登录的是不是同一个账号。更多套餐和充值流程可以看 [ChatGPT 充值教程 Space](https://huggingface.co/spaces/czgptai/chatgpt-chongzhi)，遇到报错可以用 [ChatGPT 报错查询器](https://huggingface.co/spaces/czgptai/chatgpt-baocuo) 先查原因。
 

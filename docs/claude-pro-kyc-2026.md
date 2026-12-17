@@ -30,7 +30,7 @@ Claude 的身份验证不是突然出现的，而是 2026 年 4 月起一步步�
 
 | 时间 | 事件 | 对用户的影响 |
 | --- | --- | --- |
-| 2026-11-12（即将生效） | 新版使用政策生效，禁止通过未经授权方式转售、代理 Claude（[来源](https://dev.classmethod.jp/en/articles/anthropic-usage-policy-update-bedrock-health/)） | 代充、共享账号等模式的合规风险上升 |
+| 2026-11-12（即将生效） | 新版使用政策生效，禁止通过未经授权方式转售、代理 Claude（[来源](https://dev.classmethod.jp/en/articles/anthropic-usage-policy-update-bedrock-health/)） | 代充、多人共用账号等模式的合规风险上升 |
 | 2026-11 初 | 社区集中反馈 Pro 开通、新号注册时弹出 KYC（[来源](https://explainx.ai/blog/anthropic-claude-id-verification-persona-fable-5-2026)） | 触发面从“可疑账号”扩大到付费和注册环节 |
 | 2026-10-08 | Anthropic 公布 2026 版使用政策（[来源](https://penchan.co/zh-cn/ai/claude/anthropic-usage-policy-2026/)） | 给出约一个月过渡期 |
 | 2026-07-08 | 新版隐私政策生效，Free / Pro / Max 用户均可能被要求验证年龄或身份（[来源](https://cybernews.com/ai-news/anthropic-privacy-policy-id-verification/)） | KYC 正式写入个人版条款 |
@@ -59,7 +59,7 @@ Claude 的身份验证由第三方服务商 Persona 执行，要求本人实体�
 核心原因有三条：地区政策、转售禁令和更强模型带来的合规压力。
 
 1. **地区政策没有变，只是执行更严。** 根据 Anthropic 的[支持地区政策](https://www.anthropic.com/supported-countries)，未列入名单的地区一律不支持；中国大陆、香港和澳门均不在名单内（[来源](https://aiidelist.com/blog/claude-account-bans-2026-anthropic-regional-policy)）。政策还明确，人在不支持地区时使用 Claude 即属违规，与账号注册在哪里无关。
-2. **11 月 12 日起明确禁止未经授权的转售和代理。** 新版使用政策把“通过未经授权的方式转售或代理 Claude”写进了禁止条款（[来源](https://dev.classmethod.jp/en/articles/anthropic-usage-policy-update-bedrock-health/)）。代充、拼车、共享账号这类模式，在官方条款层面已经没有灰色空间。
+2. **11 月 12 日起明确禁止未经授权的转售和代理。** 新版使用政策把“通过未经授权的方式转售或代理 Claude”写进了禁止条款（[来源](https://dev.classmethod.jp/en/articles/anthropic-usage-policy-update-bedrock-health/)）。代充、拼车、多人共用账号这类模式，在官方条款层面已经没有灰色空间。
 3. **更强的模型需要更强的身份管控。** 2026 年 6 月，Fable 5 和 Mythos 5 曾因美国出口管制被临时下架，7 月才恢复；业内普遍认为身份验证是 Anthropic 恢复和开放高能力模型的前提之一（[来源](https://www.techzine.eu/news/applications/142185/anthropic-may-require-identity-verification-for-claude-use/)）。
 
 执法力度也在上升：有报道整理 Anthropic 披露数据称，2026 年上半年共封禁约 1140 万个账号，申诉成功约 4.2 万个（[来源](https://aiidelist.com/blog/claude-account-bans-2026-anthropic-regional-policy)）。该报道还提到，疑似未经授权转售、不支持地区使用等行为都可能触发身份验证，验证不通过的账号可能被封禁。

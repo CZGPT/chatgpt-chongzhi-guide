@@ -1,12 +1,14 @@
 ---
 layout: default
-title: "chatgpt 账号购买前先看：为什么建议自己注册，订阅和记录都转不走（2026）"
-description: "想走 chatgpt 账号购买这条路之前，先看 OpenAI 官方规则：账号凭证不得交给他人、订阅不能跨账号转移、聊天记录无法合并。本文对照帮助中心说明，讲清为什么自己注册更稳，以及注册后怎么开通 Plus。"
+title: "想用别人注册好的 chatgpt 账号前先看：为什么建议自己注册，订阅和记录都转不走（2026）"
+description: "想直接使用别人注册好的 chatgpt 账号之前，先看 OpenAI 官方规则：账号凭证不得交给他人、订阅不能跨账号转移、聊天记录无法合并。本文对照帮助中心说明，讲清为什么自己注册更稳，以及注册后怎么开通 Plus。"
 ---
 
-# chatgpt 账号购买前先看：为什么建议自己注册，订阅和记录都转不走（2026）
+# 想用别人注册好的 chatgpt 账号前先看：为什么建议自己注册，订阅和记录都转不走（2026）
 
-**先说结论：** 搜 chatgpt 账号购买的人，大多只是想“马上用上 Plus”。但按 OpenAI 官方规则，账号凭证不得交给他人使用，订阅不能在账号之间转移，聊天记录也没法合并到另一个账号。别人注册好的账号，邮箱、找回方式和付款记录都不在你手里，一旦出问题，你连申诉的主体都不是。所以更稳的做法是：**用自己长期使用的邮箱注册一个账号，再在这个账号上开通 Plus 或 Pro**。注册本身免费。
+**先说结论：** 想直接用别人注册好的账号？订阅不能跨账号转移，记录不能合并。更稳的是自己注册，再充值到自己的账号。
+
+想直接使用别人注册好的 chatgpt 账号的人，大多只是想“马上用上 Plus”。但按 OpenAI 官方规则，账号凭证不得交给他人使用，订阅不能在账号之间转移，聊天记录也没法合并到另一个账号。别人注册好的账号，邮箱、找回方式和付款记录都不在你手里，一旦出问题，你连申诉的主体都不是。所以更稳的做法是：**用自己长期使用的邮箱注册一个账号，再在这个账号上开通 Plus 或 Pro**。注册本身免费。
 
 > 核对日期：2026-11-09（Asia/Shanghai）。下文规则均来自 OpenAI 使用条款和帮助中心，链接附在对应位置；页面如有更新，以官方最新版本为准。
 
@@ -54,7 +56,7 @@ ChatGPT 网页端 Settings → Security and login 里有 **Security history（�
 2. **网页注册并验证**：在 chatgpt.com 完成注册和邮箱验证，设置好个人资料。
 3. **加固账号**：开启 MFA 或通行密钥，做法见[自己注册后怎么保护账号](https://czgpt.github.io/chatgpt-chongzhi-guide/docs/chatgpt-zhanghao-anquan-huanji-2026.html)。
 4. **选套餐**：日常使用选 Plus（官方 [20 美元/月](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)）；重度 Codex / Work 用户再看 Pro 100 / 200 / 500。各档对比可参考 [ChatGPT 充值教程 Space](https://huggingface.co/spaces/czgptai/chatgpt-chongzhi)。
-5. **在自己的账号上付款**：有外币卡可直接在官网订阅；国内银行卡常被拒付的，可以在 [czgptai.com](https://www.czgptai.com/) 用支付宝或微信给**自己的账号**开通，全程不需要交出密码。开通前想确认细节，可以先看 [ChatGPT 账号常见问题](https://www.czgptai.com/faq/chatgpt-account)。
+5. **在自己的账号上付款**：有外币卡可直接在官网订阅；国内银行卡常被拒付的，可以在 [czgptai.com](https://www.czgptai.com/gptget) 用支付宝或微信给**自己的账号**开通，全程不需要交出密码。开通前想确认细节，可以先看 [ChatGPT 账号常见问题](https://www.czgptai.com/faq/chatgpt-account)。
 
 ## 五、已经在用别人注册的账号，怎么办？
 
@@ -64,7 +66,7 @@ ChatGPT 网页端 Settings → Security and login 里有 **Security history（�
 
 ## 常见问题 FAQ
 
-**1. chatgpt 账号购买和自己注册，差别到底在哪？**
+**1. 直接用别人注册好的账号和自己注册，差别到底在哪？**
 差别在归属。自己注册的账号，邮箱、登录方式和订阅都在你名下，能自己改邮箱、找回和申诉；别人注册的账号，这些都不在你手里，而且 OpenAI 条款不允许把账号凭证交给他人使用。
 
 **2. 注册 ChatGPT 要花钱吗？**
@@ -81,3 +83,5 @@ ChatGPT 网页端 Settings → Security and login 里有 **Security history（�
 
 **6. 国内自己注册后，怎么给账号开通 Plus？**
 有可用的外币卡可直接在官网订阅；没有的话，可以在 czgptai.com 用支付宝或微信给自己的账号开通，不需要提供密码。开通前确认当前登录的是你要升级的那个账号。
+
+更新于 2026-12-18
