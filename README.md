@@ -55,6 +55,7 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 
 ## 📚 分主题详细教程
 
+- [开发者选型实战：Claude Opus 5.6 上线、GPT-Ada 仅限合作方，ChatGPT 与 Claude 订阅该怎么搭配（2026）](docs/gpt-claude-new-models-opus-5-6-2026.md)（2026-12-23）
 - [ChatGPT 和 Codex 共享额度怎么算？Plus 够不够用（2026）](docs/chatgpt-codex-gongxiang-edu-plus-2026.md)（2026-12-16）
 - [ChatGPT 4年订阅与模型演变：Plus → Pro → Pro 100/200/500 一表看懂（2022-2026）](docs/chatgpt-plus-kaitong-moxing-yanbian-2022-2026.md)（2026-11-30）
 - [gpt 充值怎么看周额度：从 90% 用量反推 Plus / Pro 容量，再决定要不要升档（2026）](docs/chatgpt-plus-pro-token-edu.md)（2026-11-28 更新）
