@@ -55,6 +55,7 @@ The three notes below are summaries of new CZGPT blog posts (19 November 2026, A
 
 ## 📚 分主题详细教程
 
+- [ChatGPT 输入框预测（Composer Predictions）怎么用？Plus / Pro 可用范围、Tab 填入与不计入用量说明（2026）](docs/chatgpt-composer-predictions-guide-2026.md)（2026-12-28）
 - [GPT-6.3 Astra 回到 2009：技术可行性考证笔记、关键节点速查与视频索引](docs/gpt-6-3-astra-2009-tech-review.md)（2026-12-27）
 - [开发者选型实战：Claude Opus 5.6 上线、GPT-Ada 仅限合作方，ChatGPT 与 Claude 订阅该怎么搭配（2026）](docs/gpt-claude-new-models-opus-5-6-2026.md)（2026-12-23）
 - [ChatGPT 和 Codex 共享额度怎么算？Plus 够不够用（2026）](docs/chatgpt-codex-gongxiang-edu-plus-2026.md)（2026-12-16）
